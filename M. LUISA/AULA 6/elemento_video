@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>video</title>
+</head>
+<body>
+    <h1>elemento video </h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, id.</p>
+
+<video src="./videoplayback.mp4" 
+controls 
+loop 
+width="250"
+poster="./cpu.png"
+></video>
+
+<video src="./videoplayback (2).mp4" 
+controls 
+loop
+width="250"
+poster="./download (1).jfif"
+></video>
+
+
+</body>
+</html>
